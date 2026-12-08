@@ -39,7 +39,7 @@ ScamShield-AI/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/jeevithahiremata2007-afk/ScamShield_AI.git
 ```
 
 ### Step 2: Open the project folder
@@ -84,3 +84,4 @@ ScamShield AI is an educational prototype that uses rule-based detection. Its ri
 
 Built for Digital Safety Awareness.
 :::
+# ScamShield_AI
