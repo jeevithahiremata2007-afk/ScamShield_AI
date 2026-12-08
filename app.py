@@ -541,7 +541,7 @@ with tab3:
 st.divider()
 
 st.markdown(
-    "<center>🛡️ <b>ScamShield AI</b> | MINEARENA 1.0</center>",
+    "<center>🛡️ <b>ScamShield AI</b></center>",
     unsafe_allow_html=True
 )
 
