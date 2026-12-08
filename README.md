@@ -78,8 +78,6 @@ ScamShield AI is an educational prototype that uses rule-based detection. Its ri
 
 **Project Name:** ScamShield AI
 
-**Event:** MINEARENA 1.0
-
 **Version:** 3.0
 
 Built for Digital Safety Awareness.
